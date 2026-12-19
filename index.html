@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAMPUS CHAOS 6.0 — Simple & Funny</title>
+  <link rel="stylesheet" href="./style.css?v=6.2" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="badge">6.0 SIMPLE & FUNNY</span>
+        <h1>CAMPUS CHAOS</h1>
+        <p class="subtitle">Low attendance. High tension. Easy games, maximum comedy.</p>
+      </div>
+      <div class="hud">
+        <div class="hud-item"><span>GAME</span><strong id="hud-mode">MENU</strong></div>
+        <div class="hud-item"><span>SCORE</span><strong id="hud-score">0</strong></div>
+        <div class="hud-item"><span>TIME</span><strong id="hud-timer">--</strong></div>
+      </div>
+    </header>
+
+    <div class="ticker-wrap mic-top-bar" aria-live="polite">
+      <button id="btn-voice-toggle" class="btn-voice" type="button">🎙️ Mic: OFF</button>
+      <div id="voice-transcript" class="voice-transcript ticker-text">Mic off. Tap button to turn on!</div>
+    </div>
+
+    <main class="stage">
+      <!-- Mode Selector -->
+      <section id="menu-screen" class="screen active">
+        <h2>Pick a Simple Game</h2>
+        <div class="mode-grid">
+          <button class="mode-card" data-mode="run">
+            <span class="mode-emoji">🏃</span>
+            <strong>Campus Run</strong>
+            <small>Jump over Assignment, Attendance, Backlog, Practical, Workshop, Internship & Exam pillars! Hit 1 pillar = Game Over!</small>
+          </button>
+          <button class="mode-card" data-mode="attendance">
+            <span class="mode-emoji">📋</span>
+            <strong>Attendance Jugaad</strong>
+            <small>Tap fast to take attendance & reach 75% before time ends!</small>
+          </button>
+          <button class="mode-card" data-mode="group">
+            <span class="mode-emoji">🧟</span>
+            <strong>Wake Up Teammate</strong>
+            <small>Tap your sleeping group project partners to make them work!</small>
+          </button>
+          <button class="mode-card" data-mode="exam">
+            <span class="mode-emoji">🌙</span>
+            <strong>Exam Panic</strong>
+            <small>Just 2 buttons: Charge Laptop or Study 1 Chapter. Simple!</small>
+          </button>
+        </div>
+      </section>
+
+      <!-- Game Arena -->
+      <section id="game-screen" class="screen">
+        <div class="arena-header">
+          <div id="mode-instructions" class="instructions"></div>
+          <div class="arena-header-actions">
+            <button id="btn-quit" class="btn-secondary">Menu</button>
+          </div>
+        </div>
+
+        <div id="voice-status-bar" class="voice-status-bar">
+          <span class="voice-pill">Say: <b>"jump"</b> • <b>"shield"</b> • <b>"boost"</b> • <b>"pause"</b> • <b>"resume"</b> (or any game: <b>"tap"</b> / <b>"wake"</b> / <b>"charge"</b> / <b>"study"</b>)</span>
+        </div>
+
+        <canvas id="game-canvas" width="840" height="360"></canvas>
+
+        <div id="interactive-panel" class="interactive-panel hidden"></div>
+
+        <div class="controls-bar">
+          <button id="btn-action-a" class="btn-primary hidden"></button>
+          <button id="btn-action-b" class="btn-secondary hidden"></button>
+          <button id="btn-action-c" class="btn-secondary hidden"></button>
+          <button id="btn-action-d" class="btn-secondary hidden"></button>
+          <button id="btn-action-e" class="btn-secondary hidden"></button>
+        </div>
+      </section>
+
+      <!-- Game Over / Roast Screen -->
+      <section id="gameover-screen" class="screen">
+        <div class="roast-card">
+          <span class="badge danger" id="gameover-badge">NOOB ALERT</span>
+          <h2 id="gameover-title">💀 YOU GOT HIT!</h2>
+          <p id="gameover-roast" class="roast-quote"></p>
+          <div class="stats-row">
+            <div><span>Score</span><strong id="final-score">0</strong></div>
+            <div><span>Hit By</span><strong id="final-hit">-</strong></div>
+            <div><span>Rank</span><strong id="final-rank">Noob</strong></div>
+          </div>
+          <div class="gameover-actions">
+            <button id="btn-retry" class="btn-primary">Play Again</button>
+            <button id="btn-menu" class="btn-secondary">Pick Another Game</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- WhatsApp-style Class Group Toast Stack -->
+    <aside id="toast-container" class="toast-container" aria-live="polite"></aside>
+  </div>
+
+  <script src="./script.js?v=6.2" defer></script>
+</body>
+</html>
