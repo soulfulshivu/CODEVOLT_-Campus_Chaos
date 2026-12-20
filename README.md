@@ -1,5 +1,143 @@
-CAMPUS CHAOS 6.6 — Voice-Controlled College Mini-GamesA lightweight, browser-based college comedy game hub built with vanilla HTML, CSS, and JavaScript, featuring a top Mic: OFF / ON toggle bar, live voice transcript feedback, and low-latency Web Speech API command dispatch.Games Included (2×2 Center-Aligned Grid)Campus Run — Jump over college pillars (Assignment, Attendance, Backlog, Practical, Workshop, Internship, Exam) with voice or keyboard controls, plus Shield and Boost power-ups.Attendance Jugaad — Tap or use voice to mark attendance and hit the 75% target before time runs out.Wake Up Teammate — Wake up sleeping group project teammates before the deadline.Exam Panic — Balance laptop battery and chapters by charging and reading before running out of power.   Voice CommandsGlobal (any mode): pause / stop / ruk, resume / play / start / continueCampus Run: jump (instant trigger), shield, boostAttendance Jugaad: present, sir, tap, mark, yes, attendance, hajriWake Up Teammate: wake, submit, shout, utho, tap, workExam Panic: charge / battery / plug, read / study / chapter / padh   Keyboard ShortcutsSpace / ArrowUp: Jump (in Campus Run)KeyB: Boost (in Campus Run)KeyP: Pause / Resume   Project Structurecampus-chaos/
-├── index.html   # Top mic bar, 4-game menu, arena, and roast game-over screen
-├── style.css    # Dark UI styling, top mic bar layout, and centered 2x2 mode grid
-└── script.js    # Dual voice engine (SpeechRecognition + loudness monitor) & game loops
-How to Run LocallyExtract campus-chaos-6.6-english-voice.zip into a folder.   Serve the folder over localhost or HTTPS (for example, using VS Code Live Server or python -m http.server) so browser microphone permissions work reliably.Open the app in Chrome or Edge, click 🎙️ Mic: OFF at the top to enable voice commands, and pick a game.   Browser NotesWord recognition relies on SpeechRecognition / webkitSpeechRecognition (best in Chromium-based browsers).Audio capture also initializes a getUserMedia + AudioContext loudness monitor for mic-status feedback.   
+# 🎓 CAMPUS CHAOS 6.0
+
+### Low Attendance. High Tension. Maximum Comedy. 😂
+
+**Campus Chaos 6.0** is a fun, interactive browser-based mini-game collection inspired by the everyday struggles, unforgettable moments, and hilarious situations of college student life.
+
+From fighting attendance shortages to surviving exam pressure and waking up sleeping group-project teammates, Campus Chaos turns relatable campus experiences into chaotic little games!
+
+## 🚀 Live Demo
+
+🔗 **Play the Game:** [Add your deployed GitHub Pages URL here]
+
+## 🎮 Game Modes
+
+Choose your challenge and see whether you survive college life!
+
+| Game Mode | Description |
+|---|---|
+| 🏃 Campus Run | Jump over Assignment, Attendance, Backlog, Practical, Workshop, Internship and Exam obstacles. |
+| 📋 Attendance Jugaad | Tap your way towards the legendary 75% attendance requirement. |
+| 🧟 Wake Up Teammate | Wake up your sleeping group-project teammates before the deadline. |
+| 🌙 Exam Panic | Balance laptop battery and studying to complete five chapters. |
+
+## ✨ Key Features
+
+- **Multiple Game Modes:** Different mini-games based on relatable college situations.
+- **Voice-Controlled Gameplay:** Use voice commands to interact with games.
+- **Keyboard Controls:** Play using keyboard shortcuts where supported.
+- **Interactive Canvas:** Dynamic game visuals powered by HTML5 Canvas.
+- **Live Score & Timer:** Track your performance while playing.
+- **Funny Roasts:** Get hilarious messages based on your game results.
+- **Random Campus Announcements:** Enjoy relatable college-style notifications.
+- **WhatsApp-Style Toast Messages:** Random messages inspired by college group chats.
+- **Responsive Interface:** A dark-themed interface designed for different screen sizes.
+
+## 🎙️ Voice Commands
+
+Campus Chaos includes voice-command support using the browser's Web Speech API.
+
+Some supported commands include:
+
+| Command | Action |
+|---|---|
+| Jump | Jump over obstacles |
+| Shield | Activate protection |
+| Boost | Increase speed |
+| Pause | Pause the game |
+| Resume | Continue playing |
+| Present / Sir | Mark attendance |
+| Wake / Submit | Wake teammates |
+| Charge | Charge laptop |
+| Study | Complete a chapter |
+
+*Voice recognition availability depends on browser support and microphone permissions. Chrome or Edge is recommended.*
+
+## 🛠️ Tech Stack
+
+- **HTML5** – Structure and game interface.
+- **CSS3** – Styling, animations and responsive layout.
+- **JavaScript (Vanilla JS)** – Game logic, interactions and event handling.
+- **HTML5 Canvas API** – Game rendering.
+- **Web Speech API** – Voice-command recognition.
+- **Web Audio API** – Microphone audio monitoring.
+
+## 📂 Project Structure
+
+```text
+campus-chaos/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+├── LICENSE
+│
+└── assets/
+    ├── screenshots/
+    └── demo.gif
+```
+
+## 💻 Run Locally
+
+No framework installation or complex setup is required.
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/campus-chaos.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd campus-chaos
+```
+
+3. Open `index.html` in your browser.
+
+Alternatively, use the Live Server extension in VS Code.
+
+**Note:** Microphone and speech-recognition features may require HTTPS or localhost and browser permission.
+
+## 🌐 Deployment
+
+The project can be hosted using GitHub Pages.
+
+1. Open your repository on GitHub.
+2. Navigate to **Settings → Pages**.
+3. Select **Deploy from a branch**.
+4. Choose the `main` branch and `/ (root)` folder.
+5. Save your settings.
+6. Open the generated deployment URL.
+
+## 🎯 Why Campus Chaos?
+
+College life is a combination of deadlines, attendance struggles, last-minute assignments, group projects, surprise vivas and exam-night panic.
+
+Campus Chaos takes these familiar experiences and turns them into an entertaining gaming experience.
+
+Because surviving college deserves its own game! 😂
+
+## 🔮 Future Improvements
+
+- Add more hilarious campus-themed mini-games.
+- Introduce multiplayer challenges.
+- Add high-score leaderboards.
+- Include more voice-command interactions.
+- Add sound effects and background music.
+- Introduce achievement badges and difficulty levels.
+
+## 👩‍💻 Developed By
+
+**Shivanshi Karanjai**
+
+CSE (AI & ML) Student
+
+Built with ❤️, JavaScript and a little bit of college chaos.
+
+---
+
+⭐ If you enjoy the game, consider giving this repository a star!
+
+**Low attendance. High tension. Infinite chaos.** 🎓
